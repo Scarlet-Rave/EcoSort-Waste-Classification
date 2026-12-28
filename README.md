@@ -8,6 +8,14 @@ No installation is required, and your photo stays on your device.
 
 EcoSort classifies each photo into one of six categories: **cardboard, glass, metal, paper, plastic or trash**. It then provides clear guidance on how to sort the item. The project was developed as a university group project on machine learning.
 
+## Screenshots
+
+The first screenshot uses a sample image.
+
+![EcoSort result for a sample cardboard box](docs/screenshots/result.png)
+
+![The EcoSort sorting guide](docs/screenshots/sorting-guide.png)
+
 ## How to use it
 
 1. Open the website.
