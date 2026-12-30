@@ -33,7 +33,7 @@ If the result is uncertain, EcoSort asks you to check the item yourself.
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Pages and text | `pages-ui/src/App.tsx` |
 | Colours and layout | `pages-ui/src/index.css` |
